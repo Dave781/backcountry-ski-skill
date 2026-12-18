@@ -1,0 +1,281 @@
+{
+ "_source": "OpenStreetMap amenity=parking via Overpass API, nearest lot to each trailhead",
+ "_license": "(c) OpenStreetMap contributors, ODbL",
+ "radius_m": 1200,
+ "trailheads": {
+  "44.0228,-121.7314": {
+   "name": "Sparks Lake Trailhead",
+   "lat": 44.02448,
+   "lon": -121.72665,
+   "dist_m": 423,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/740850339"
+  },
+  "44.165,-121.628": {
+   "name": "Overflow Parking",
+   "lat": 44.16165,
+   "lon": -121.63667,
+   "dist_m": 784,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/100326951"
+  },
+  "45.304,-121.672": {
+   "name": "White River West Sno-Park",
+   "lat": 45.30368,
+   "lon": -121.67421,
+   "dist_m": 176,
+   "fee": "no",
+   "osm": "https://www.openstreetmap.org/way/40773253"
+  },
+  "45.3311,-121.711": {
+   "name": null,
+   "lat": 45.33074,
+   "lon": -121.71118,
+   "dist_m": 42,
+   "fee": "no",
+   "osm": "https://www.openstreetmap.org/way/44553839"
+  },
+  "46.637,-121.391": {
+   "name": null,
+   "lat": 46.63776,
+   "lon": -121.39307,
+   "dist_m": 179,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/1236145149"
+  },
+  "46.6388,-121.388": {
+   "name": null,
+   "lat": 46.63938,
+   "lon": -121.38499,
+   "dist_m": 238,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/1303357223"
+  },
+  "46.7752,-121.7465": {
+   "name": null,
+   "lat": 46.77512,
+   "lon": -121.74692,
+   "dist_m": 33,
+   "fee": "no",
+   "osm": "https://www.openstreetmap.org/way/100519133"
+  },
+  "46.7861,-121.7355": {
+   "name": null,
+   "lat": 46.78611,
+   "lon": -121.7357,
+   "dist_m": 15,
+   "fee": "no",
+   "osm": "https://www.openstreetmap.org/way/970437612"
+  },
+  "46.872,-121.516": {
+   "name": null,
+   "lat": 46.87436,
+   "lon": -121.51647,
+   "dist_m": 264,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/247559216"
+  },
+  "46.902,-121.643": {
+   "name": null,
+   "lat": 46.90205,
+   "lon": -121.64209,
+   "dist_m": 69,
+   "fee": "no",
+   "osm": "https://www.openstreetmap.org/way/179220792"
+  },
+  "46.9224,-121.5337": {
+   "name": "Crystal Lake Trailhead",
+   "lat": 46.92235,
+   "lon": -121.53369,
+   "dist_m": 6,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/504573350"
+  },
+  "46.9357,-121.4738": {
+   "name": null,
+   "lat": 46.93692,
+   "lon": -121.47325,
+   "dist_m": 141,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/87090540"
+  },
+  "46.968,-121.483": {
+   "name": null,
+   "lat": 46.96179,
+   "lon": -121.48322,
+   "dist_m": 689,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/376625107"
+  },
+  "47.009,-121.533": {
+   "name": "Suntop Trailhead",
+   "lat": 47.00827,
+   "lon": -121.53245,
+   "dist_m": 91,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/376490231"
+  },
+  "47.292,-120.399": {
+   "name": null,
+   "lat": 47.29274,
+   "lon": -120.39876,
+   "dist_m": 84,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/42016973"
+  },
+  "47.335,-120.578": {
+   "name": null,
+   "lat": 47.33556,
+   "lon": -120.58051,
+   "dist_m": 199,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/560528319"
+  },
+  "47.39,-121.38": {
+   "name": "Gold Creek Trailhead",
+   "lat": 47.39651,
+   "lon": -121.37923,
+   "dist_m": 725,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/243007190"
+  },
+  "47.393,-121.392": {
+   "name": "Hyak",
+   "lat": 47.3913,
+   "lon": -121.3921,
+   "dist_m": 188,
+   "fee": "yes",
+   "osm": "https://www.openstreetmap.org/way/111661057"
+  },
+  "47.3978,-121.4862": {
+   "name": null,
+   "lat": 47.39779,
+   "lon": -121.48659,
+   "dist_m": 29,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/243368257"
+  },
+  "47.4245,-121.417": {
+   "name": null,
+   "lat": 47.42424,
+   "lon": -121.41562,
+   "dist_m": 107,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/260996195"
+  },
+  "47.4284,-121.4133": {
+   "name": "PCT Parking",
+   "lat": 47.4282,
+   "lon": -121.4136,
+   "dist_m": 32,
+   "fee": "Northwest Forest Pass",
+   "osm": "https://www.openstreetmap.org/way/241584270"
+  },
+  "47.4448,-121.4245": {
+   "name": "Main Lot",
+   "lat": 47.4445,
+   "lon": -121.42375,
+   "dist_m": 65,
+   "fee": "no",
+   "osm": "https://www.openstreetmap.org/way/122089679"
+  },
+  "47.7462,-121.088": {
+   "name": "B",
+   "lat": 47.74666,
+   "lon": -121.08738,
+   "dist_m": 69,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/1020156874"
+  },
+  "47.7637,-121.0337": null,
+  "47.7697,-121.0126": {
+   "name": null,
+   "lat": 47.77188,
+   "lon": -121.0126,
+   "dist_m": 242,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/472682347"
+  },
+  "47.785,-121.037": null,
+  "47.969,-123.498": {
+   "name": null,
+   "lat": 47.96971,
+   "lon": -123.49724,
+   "dist_m": 97,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/34746464"
+  },
+  "48.519,-120.674": {
+   "name": null,
+   "lat": 48.51911,
+   "lon": -120.67424,
+   "dist_m": 21,
+   "fee": "yes",
+   "osm": "https://www.openstreetmap.org/way/301865978"
+  },
+  "48.5565,-120.6549": {
+   "name": null,
+   "lat": 48.55692,
+   "lon": -120.65444,
+   "dist_m": 58,
+   "fee": "yes",
+   "osm": "https://www.openstreetmap.org/way/427749418"
+  },
+  "48.599,-120.586": {
+   "name": "Silver Star Sno-Park",
+   "lat": 48.59846,
+   "lon": -120.58625,
+   "dist_m": 62,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/1485487396"
+  },
+  "48.7068,-121.8126": {
+   "name": null,
+   "lat": 48.70666,
+   "lon": -121.81124,
+   "dist_m": 101,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/183382338"
+  },
+  "48.802,-121.896": {
+   "name": null,
+   "lat": 48.80208,
+   "lon": -121.89591,
+   "dist_m": 11,
+   "fee": "yes",
+   "osm": "https://www.openstreetmap.org/way/296392530"
+  },
+  "48.862,-121.682": {
+   "name": "Overflow/Backcountry Parking",
+   "lat": 48.86241,
+   "lon": -121.68219,
+   "dist_m": 47,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/243693393"
+  },
+  "50.114,-122.947": {
+   "name": null,
+   "lat": 50.1148,
+   "lon": -122.94898,
+   "dist_m": 167,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/401887254"
+  },
+  "50.115,-122.955": {
+   "name": null,
+   "lat": 50.11537,
+   "lon": -122.95566,
+   "dist_m": 62,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/874460119"
+  },
+  "50.367,-122.488": {
+   "name": "Joffre Lakes Trailhead",
+   "lat": 50.36968,
+   "lon": -122.49959,
+   "dist_m": 873,
+   "fee": null,
+   "osm": "https://www.openstreetmap.org/way/133434835"
+  }
+ }
+}

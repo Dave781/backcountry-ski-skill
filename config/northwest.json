@@ -1,0 +1,312 @@
+{
+  "_comment": "Favorite lift-served mountains (the user's OpenSnow favorites, in their order) and Northwest backcountry road trips beyond the 3-hour radius. Road trips are shown on the website and never enter the NWAC ranking. Road-trip tours: coordinates approximate; terrain class is an estimate (onX publishes no ATES for Oregon or BC). Mt Hood lives in zones.json as a stretch zone (NWAC 3032), so it is not repeated here.",
+  "favorites": [
+    {
+      "name": "Crystal Mountain",
+      "short": "Crystal",
+      "slug": "crystalmountain",
+      "region": "WA",
+      "nw": true,
+      "pass": "Ikon",
+      "drive_h": 2.0,
+      "role": "day",
+      "fallback_order": 1
+    },
+    {
+      "name": "Stevens Pass",
+      "short": "Stevens",
+      "slug": "stevenspass",
+      "region": "WA",
+      "nw": true,
+      "pass": "Whistler 5-pack",
+      "drive_h": 1.75,
+      "role": "day",
+      "fallback_order": 3
+    },
+    {
+      "name": "Alpental",
+      "short": "Alpental",
+      "slug": "summitatsnoqualmiealpental",
+      "region": "WA",
+      "nw": true,
+      "pass": "Ikon",
+      "drive_h": 1.0,
+      "role": "day",
+      "fallback_order": 2
+    },
+    {
+      "name": "Whistler Blackcomb",
+      "short": "Whistler",
+      "slug": "cawhistler",
+      "region": "BC",
+      "nw": true,
+      "pass": "Whistler 5-pack",
+      "drive_h": 4.5,
+      "role": "stretch",
+      "fallback_order": 5
+    },
+    {
+      "name": "Summit Central",
+      "short": "Summit Central",
+      "slug": "summitatsnoqualmiecentral",
+      "region": "WA",
+      "nw": true,
+      "pass": "Ikon",
+      "drive_h": 1.0,
+      "role": "day",
+      "fallback_order": 2
+    },
+    {
+      "name": "Mt. Bachelor",
+      "short": "Bachelor",
+      "slug": "mountbachelor",
+      "region": "OR",
+      "nw": true,
+      "pass": "Ikon",
+      "drive_h": 5.5,
+      "role": "trip",
+      "fallback_order": 4
+    },
+    {
+      "name": "Solitude",
+      "short": "Solitude",
+      "slug": "solitude",
+      "region": "UT",
+      "nw": false,
+      "pass": "Ikon",
+      "drive_h": null,
+      "role": "trip",
+      "fallback_order": 6
+    },
+    {
+      "name": "Taos",
+      "short": "Taos",
+      "slug": "taos",
+      "region": "NM",
+      "nw": false,
+      "pass": "Ikon",
+      "drive_h": null,
+      "role": "trip",
+      "fallback_order": 6
+    }
+  ],
+  "road_trips": [
+    {
+      "id": "sea_to_sky",
+      "name": "Sea to Sky",
+      "near": "Whistler, BC",
+      "center": "Avalanche Canada",
+      "source": "avcan",
+      "lat": 50.1163,
+      "lon": -122.9574,
+      "drive_h": 4.5,
+      "url": "https://avalanche.ca/forecasts/sea-to-sky",
+      "opensnow": "cawhistler",
+      "note": "Border crossing. Spearhead, Blackcomb backcountry, Duffey Lake.",
+      "snotel": null,
+      "min_in": null,
+      "good_in": null,
+      "tours": [
+        {
+          "name": "Flute Bowl via Whistler Mountain",
+          "trailhead": [
+            50.115,
+            -122.955
+          ],
+          "objective": [
+            50.046,
+            -122.938
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            5800,
+            6600
+          ],
+          "terrain": 2,
+          "bands": [
+            "middle",
+            "upper"
+          ],
+          "drive_h": 4.0,
+          "lift": "Whistler lift ticket or EDGE Card",
+          "peak": "Flute Peak",
+          "hazards": "Outside the ski area boundary: no patrol or avalanche control.",
+          "best": "Mid-winter"
+        },
+        {
+          "name": "Spearhead Col via Blackcomb (Decker Glacier)",
+          "trailhead": [
+            50.114,
+            -122.947
+          ],
+          "objective": [
+            50.074,
+            -122.878
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            6000,
+            8000
+          ],
+          "terrain": 3,
+          "bands": [
+            "middle",
+            "upper"
+          ],
+          "drive_h": 4.0,
+          "lift": "Blackcomb lift ticket or EDGE Card",
+          "peak": "Decker Mountain",
+          "hazards": "Glaciated alpine terrain; crevasses and big avalanche paths.",
+          "best": "Spring"
+        },
+        {
+          "name": "Cerise Creek to Keith's Hut (Duffey Lake Road)",
+          "trailhead": [
+            50.367,
+            -122.488
+          ],
+          "objective": [
+            50.334,
+            -122.454
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            4100,
+            7500
+          ],
+          "terrain": 2,
+          "bands": [
+            "lower",
+            "middle",
+            "upper"
+          ],
+          "drive_h": 4.75,
+          "peak": "Vantage Peak",
+          "hazards": "Big alpine bowls above the hut; runouts cross the approach.",
+          "best": "Mid-winter"
+        }
+      ]
+    },
+    {
+      "id": "central_oregon",
+      "name": "Central Oregon",
+      "near": "Mt. Bachelor, OR",
+      "center": "Central Oregon Avalanche Center",
+      "source": "map",
+      "map_id": 2470,
+      "lat": 43.9792,
+      "lon": -121.6886,
+      "drive_h": 5.5,
+      "url": "https://coavalanche.org/pages/forecasts/#/central-cascades",
+      "opensnow": "mountbachelor",
+      "note": "Tumalo, Broken Top, the Three Sisters.",
+      "snotel": {
+        "triplet": "815:OR:SNTL",
+        "name": "Three Creeks Meadow",
+        "elev_ft": 5680
+      },
+      "min_in": 30,
+      "good_in": 50,
+      "tours": [
+        {
+          "name": "Tumalo Mountain (Dutchman Flat)",
+          "trailhead": [
+            44.0228,
+            -121.7314
+          ],
+          "objective": [
+            44.0337,
+            -121.7276
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            6350,
+            7775
+          ],
+          "terrain": 2,
+          "bands": [
+            "middle",
+            "upper"
+          ],
+          "drive_h": 5.25,
+          "peak": "Tumalo Mountain",
+          "hazards": "The NE bowl is a wind-loaded avalanche path.",
+          "best": "Mid-winter"
+        },
+        {
+          "name": "Tam McArthur Rim (Three Creek)",
+          "trailhead": [
+            44.165,
+            -121.628
+          ],
+          "objective": [
+            44.135,
+            -121.665
+          ],
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            5300,
+            7700
+          ],
+          "terrain": 2,
+          "bands": [
+            "middle",
+            "upper"
+          ],
+          "drive_h": 5.5,
+          "peak": "Tam McArthur Rim",
+          "hazards": "Corniced rim; long approach.",
+          "best": "Mid-winter, spring"
+        },
+        {
+          "name": "Broken Top crater",
+          "trailhead": [
+            44.0228,
+            -121.7314
+          ],
+          "objective": [
+            44.0828,
+            -121.6993
+          ],
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            6350,
+            9175
+          ],
+          "terrain": 3,
+          "bands": [
+            "middle",
+            "upper"
+          ],
+          "drive_h": 5.25,
+          "peak": "Broken Top",
+          "hazards": "Steep crater walls and rockfall; long, committing day.",
+          "best": "Spring"
+        }
+      ]
+    }
+  ],
+  "fallback_note": "Resort fallback order: see config/profile.md. Day trips first, then trips, then weekend stretches."
+}

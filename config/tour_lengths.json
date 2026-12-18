@@ -1,0 +1,615 @@
+{
+ "_source": "python3 scripts/refresh_lengths.py",
+ "tours": {
+  "snoqualmie::Kendall Knob / Kendall Trees (Commonwealth Basin)": {
+   "one_way_mi": 2.2,
+   "round_trip_mi": 4.4,
+   "climb_ft": 2400,
+   "lot_ft": 3045,
+   "from": "lot",
+   "off_trail_pct": 47,
+   "straight_mi": 1.6,
+   "lift": false
+  },
+  "snoqualmie::Source Lake / Pineapple Pass / Chair Peak basin": {
+   "one_way_mi": 2.3,
+   "round_trip_mi": 4.5,
+   "climb_ft": 2500,
+   "lot_ft": 3117,
+   "from": "lot",
+   "off_trail_pct": 14,
+   "straight_mi": 1.7,
+   "lift": false
+  },
+  "snoqualmie::Snow Lake via Alpental Valley": {
+   "one_way_mi": 3.0,
+   "round_trip_mi": 6.1,
+   "climb_ft": 1300,
+   "lot_ft": 3117,
+   "from": "lot",
+   "off_trail_pct": 28,
+   "straight_mi": 2.4,
+   "lift": false
+  },
+  "snoqualmie::Snoqualmie Mountain via the Phantom": {
+   "one_way_mi": 2.9,
+   "round_trip_mi": 5.8,
+   "climb_ft": 3200,
+   "lot_ft": 3117,
+   "from": "lot",
+   "off_trail_pct": 33,
+   "straight_mi": 1.0,
+   "lift": false
+  },
+  "snoqualmie::Slot Couloir (Snoqualmie Mountain north side)": {
+   "one_way_mi": 2.9,
+   "round_trip_mi": 5.8,
+   "climb_ft": 3200,
+   "lot_ft": 3117,
+   "from": "lot",
+   "off_trail_pct": 42,
+   "straight_mi": 1.2,
+   "lift": false
+  },
+  "snoqualmie::Red Mountain / Commonwealth Basin": {
+   "one_way_mi": 2.6,
+   "round_trip_mi": 5.2,
+   "climb_ft": 2800,
+   "lot_ft": 3045,
+   "from": "lot",
+   "off_trail_pct": 17,
+   "straight_mi": 2.1,
+   "lift": false
+  },
+  "snoqualmie::Mt Catherine": {
+   "one_way_mi": 3.6,
+   "round_trip_mi": 7.2,
+   "climb_ft": 2400,
+   "lot_ft": 2562,
+   "from": "lot",
+   "off_trail_pct": 16,
+   "straight_mi": 2.9,
+   "lift": false
+  },
+  "snoqualmie::Roaring Ridge": {
+   "one_way_mi": 2.9,
+   "round_trip_mi": 5.7,
+   "climb_ft": 2400,
+   "lot_ft": 2562,
+   "from": "lot",
+   "off_trail_pct": 38,
+   "straight_mi": 2.5,
+   "lift": false
+  },
+  "snoqualmie::Rampart Ridge / Mt Margaret": {
+   "one_way_mi": 2.6,
+   "round_trip_mi": 5.3,
+   "climb_ft": 2900,
+   "lot_ft": 2579,
+   "from": "trailhead",
+   "off_trail_pct": 54,
+   "straight_mi": 1.3,
+   "lift": false
+  },
+  "snoqualmie::Silver Peak": {
+   "one_way_mi": 6.5,
+   "round_trip_mi": 13.1,
+   "climb_ft": 3000,
+   "lot_ft": 2562,
+   "from": "lot",
+   "off_trail_pct": 35,
+   "straight_mi": 5.1,
+   "lift": false
+  },
+  "snoqualmie::Granite Mountain (Exit 47)": {
+   "one_way_mi": 3.4,
+   "round_trip_mi": 6.7,
+   "climb_ft": 3700,
+   "lot_ft": 1942,
+   "from": "lot",
+   "off_trail_pct": 96,
+   "straight_mi": 1.4,
+   "lift": false
+  },
+  "snoqualmie::Hyak / Hidden Valley sidecountry": {
+   "one_way_mi": 1.4,
+   "round_trip_mi": 2.9,
+   "climb_ft": 1200,
+   "lot_ft": 2562,
+   "from": "lot",
+   "off_trail_pct": 92,
+   "straight_mi": 1.1,
+   "lift": false
+  },
+  "snoqualmie::Summit West uphill laps": {
+   "one_way_mi": 0.8,
+   "round_trip_mi": 1.6,
+   "climb_ft": 800,
+   "lot_ft": 2995,
+   "from": "lot",
+   "off_trail_pct": 79,
+   "straight_mi": 0.6,
+   "lift": false
+  },
+  "stevens::Skyline Ridge / Skyline Lake": {
+   "one_way_mi": 1.1,
+   "round_trip_mi": 2.3,
+   "climb_ft": 1000,
+   "lot_ft": 4072,
+   "from": "lot",
+   "off_trail_pct": 49,
+   "straight_mi": 0.8,
+   "lift": false
+  },
+  "stevens::Yodelin": {
+   "one_way_mi": 1.2,
+   "round_trip_mi": 2.4,
+   "climb_ft": 1300,
+   "lot_ft": 3271,
+   "from": "trailhead",
+   "off_trail_pct": 95,
+   "straight_mi": 0.8,
+   "lift": false
+  },
+  "stevens::Lake Valhalla / Mt McCausland": {
+   "one_way_mi": 3.0,
+   "round_trip_mi": 6.0,
+   "climb_ft": 1700,
+   "lot_ft": 3291,
+   "from": "trailhead",
+   "off_trail_pct": 69,
+   "straight_mi": 2.4,
+   "lift": false
+  },
+  "stevens::Lichtenberg Mountain": {
+   "one_way_mi": 3.5,
+   "round_trip_mi": 7.0,
+   "climb_ft": 2600,
+   "lot_ft": 3291,
+   "from": "trailhead",
+   "off_trail_pct": 58,
+   "straight_mi": 2.8,
+   "lift": false
+  },
+  "stevens::Arrowhead Mountain": {
+   "one_way_mi": 2.7,
+   "round_trip_mi": 5.5,
+   "climb_ft": 3000,
+   "lot_ft": 3005,
+   "from": "lot",
+   "off_trail_pct": 100,
+   "straight_mi": 1.9,
+   "lift": false
+  },
+  "stevens::Jim Hill Mountain (Lanham Lake)": {
+   "one_way_mi": 3.9,
+   "round_trip_mi": 7.7,
+   "climb_ft": 3700,
+   "lot_ft": 3005,
+   "from": "lot",
+   "off_trail_pct": 78,
+   "straight_mi": 2.9,
+   "lift": false
+  },
+  "stevens::Heather Ridge extension": {
+   "one_way_mi": 2.5,
+   "round_trip_mi": 4.9,
+   "climb_ft": 1200,
+   "lot_ft": 4072,
+   "from": "lot",
+   "off_trail_pct": 73,
+   "straight_mi": 1.8,
+   "lift": false
+  },
+  "crystal::Bullion Basin / Blue Bell Pass / Crown Point": {
+   "one_way_mi": 1.8,
+   "round_trip_mi": 3.6,
+   "climb_ft": 2000,
+   "lot_ft": 4354,
+   "from": "lot",
+   "off_trail_pct": 68,
+   "straight_mi": 1.0,
+   "lift": false
+  },
+  "crystal::Cement Basin": {
+   "one_way_mi": 1.9,
+   "round_trip_mi": 3.7,
+   "climb_ft": 1800,
+   "lot_ft": 4354,
+   "from": "lot",
+   "off_trail_pct": 72,
+   "straight_mi": 1.4,
+   "lift": false
+  },
+  "crystal::Norse Peak / Crow Basin": {
+   "one_way_mi": 2.8,
+   "round_trip_mi": 5.5,
+   "climb_ft": 2700,
+   "lot_ft": 4505,
+   "from": "trailhead",
+   "off_trail_pct": 80,
+   "straight_mi": 2.0,
+   "lift": false
+  },
+  "crystal::East Peak sidecountry (outside the boundary)": {
+   "one_way_mi": 1.9,
+   "round_trip_mi": 3.8,
+   "climb_ft": 2100,
+   "lot_ft": 4354,
+   "from": "lot",
+   "off_trail_pct": 17,
+   "straight_mi": 0.8,
+   "lift": true
+  },
+  "crystal::Crystal Lakes / Crystal Peak (MRNP)": {
+   "one_way_mi": 2.7,
+   "round_trip_mi": 5.5,
+   "climb_ft": 3000,
+   "lot_ft": 3576,
+   "from": "lot",
+   "off_trail_pct": 97,
+   "straight_mi": 1.1,
+   "lift": false
+  },
+  "crystal::Castle Mountain East (Corral Pass Road)": {
+   "one_way_mi": 5.3,
+   "round_trip_mi": 10.7,
+   "climb_ft": 3800,
+   "lot_ft": 2628,
+   "from": "lot",
+   "off_trail_pct": 95,
+   "straight_mi": 4.2,
+   "lift": false
+  },
+  "crystal::Sheep Lake / Naches Peak (Chinook Pass)": {
+   "one_way_mi": 1.1,
+   "round_trip_mi": 2.1,
+   "climb_ft": 1100,
+   "lot_ft": 5331,
+   "from": "lot",
+   "off_trail_pct": 100,
+   "straight_mi": 0.8,
+   "lift": false
+  },
+  "rainier_paradise::Mazama Ridge": {
+   "one_way_mi": 1.5,
+   "round_trip_mi": 3.0,
+   "climb_ft": 300,
+   "lot_ft": 5440,
+   "from": "lot",
+   "off_trail_pct": 50,
+   "straight_mi": 1.1,
+   "lift": false
+  },
+  "rainier_paradise::Edith Creek Basin / Panorama Point": {
+   "one_way_mi": 1.5,
+   "round_trip_mi": 3.0,
+   "climb_ft": 1500,
+   "lot_ft": 5440,
+   "from": "lot",
+   "off_trail_pct": 29,
+   "straight_mi": 1.2,
+   "lift": false
+  },
+  "rainier_paradise::Muir Snowfield to Camp Muir": {
+   "one_way_mi": 4.2,
+   "round_trip_mi": 8.4,
+   "climb_ft": 4600,
+   "lot_ft": 5440,
+   "from": "lot",
+   "off_trail_pct": 2,
+   "straight_mi": 3.4,
+   "lift": false
+  },
+  "rainier_paradise::Tatoosh: Castle / Pinnacle saddle from Narada Falls": {
+   "one_way_mi": 1.8,
+   "round_trip_mi": 3.6,
+   "climb_ft": 1700,
+   "lot_ft": 4770,
+   "from": "lot",
+   "off_trail_pct": 86,
+   "straight_mi": 1.4,
+   "lift": false
+  },
+  "rainier_paradise::Nisqually Chute / Nisqually Glacier": {
+   "one_way_mi": 2.0,
+   "round_trip_mi": 4.1,
+   "climb_ft": 1600,
+   "lot_ft": 5440,
+   "from": "lot",
+   "off_trail_pct": 41,
+   "straight_mi": 1.6,
+   "lift": false
+  },
+  "rainier_paradise::Inter Glacier / Camp Schurman (White River)": {
+   "one_way_mi": 5.7,
+   "round_trip_mi": 11.4,
+   "climb_ft": 5100,
+   "lot_ft": 4331,
+   "from": "lot",
+   "off_trail_pct": 1,
+   "straight_mi": 4.8,
+   "lift": false
+  },
+  "baker::Herman Saddle / Mt Herman / Bagley Lakes": {
+   "one_way_mi": 2.2,
+   "round_trip_mi": 4.5,
+   "climb_ft": 1900,
+   "lot_ft": 4252,
+   "from": "lot",
+   "off_trail_pct": 6,
+   "straight_mi": 1.7,
+   "lift": false
+  },
+  "baker::Table Mountain / Artist Point": {
+   "one_way_mi": 1.4,
+   "round_trip_mi": 2.8,
+   "climb_ft": 1400,
+   "lot_ft": 4252,
+   "from": "lot",
+   "off_trail_pct": 19,
+   "straight_mi": 1.2,
+   "lift": false
+  },
+  "baker::Swift Creek valley": {
+   "one_way_mi": 2.8,
+   "round_trip_mi": 5.6,
+   "climb_ft": 700,
+   "lot_ft": 4252,
+   "from": "lot",
+   "off_trail_pct": 5,
+   "straight_mi": 1.8,
+   "lift": false
+  },
+  "baker::Shuksan Arm": {
+   "one_way_mi": 3.0,
+   "round_trip_mi": 6.1,
+   "climb_ft": 1600,
+   "lot_ft": 4252,
+   "from": "lot",
+   "off_trail_pct": 86,
+   "straight_mi": 2.3,
+   "lift": false
+  },
+  "baker::Ptarmigan Ridge / Coleman Pinnacle": {
+   "one_way_mi": 4.7,
+   "round_trip_mi": 9.3,
+   "climb_ft": 2100,
+   "lot_ft": 4252,
+   "from": "lot",
+   "off_trail_pct": 13,
+   "straight_mi": 3.9,
+   "lift": false
+  },
+  "baker::Mt Baker Easton Glacier (Schreibers Meadow)": {
+   "one_way_mi": 7.3,
+   "round_trip_mi": 14.7,
+   "climb_ft": 7400,
+   "lot_ft": 3346,
+   "from": "lot",
+   "off_trail_pct": 0,
+   "straight_mi": 4.8,
+   "lift": false
+  },
+  "baker::Mt Baker Coleman-Deming (Heliotrope Ridge)": {
+   "one_way_mi": 6.4,
+   "round_trip_mi": 12.7,
+   "climb_ft": 7000,
+   "lot_ft": 3799,
+   "from": "lot",
+   "off_trail_pct": 9,
+   "straight_mi": 4.1,
+   "lift": false
+  },
+  "white_pass::Hogback Mountain": {
+   "one_way_mi": 4.2,
+   "round_trip_mi": 8.5,
+   "climb_ft": 2300,
+   "lot_ft": 4518,
+   "from": "lot",
+   "off_trail_pct": 100,
+   "straight_mi": 3.3,
+   "lift": false
+  },
+  "white_pass::Round Mountain": {
+   "one_way_mi": 2.8,
+   "round_trip_mi": 5.6,
+   "climb_ft": 1500,
+   "lot_ft": 4518,
+   "from": "lot",
+   "off_trail_pct": 91,
+   "straight_mi": 2.1,
+   "lift": false
+  },
+  "white_pass::Pigtail Peak sidecountry": {
+   "one_way_mi": 1.5,
+   "round_trip_mi": 3.0,
+   "climb_ft": 1500,
+   "lot_ft": 4518,
+   "from": "lot",
+   "off_trail_pct": 100,
+   "straight_mi": 1.1,
+   "lift": true
+  },
+  "blewett_mission::Tronsen Ridge / Windy Knob": {
+   "one_way_mi": 2.0,
+   "round_trip_mi": 4.0,
+   "climb_ft": 1600,
+   "lot_ft": 4150,
+   "from": "lot",
+   "off_trail_pct": 96,
+   "straight_mi": 1.6,
+   "lift": false
+  },
+  "blewett_mission::Diamond Head": {
+   "one_way_mi": 2.4,
+   "round_trip_mi": 4.7,
+   "climb_ft": 1800,
+   "lot_ft": 4150,
+   "from": "lot",
+   "off_trail_pct": 73,
+   "straight_mi": 1.9,
+   "lift": false
+  },
+  "blewett_mission::Mission Ridge sidecountry (Bomber Bowl / Mission Peak)": {
+   "one_way_mi": 2.0,
+   "round_trip_mi": 4.0,
+   "climb_ft": 2200,
+   "lot_ft": 4580,
+   "from": "lot",
+   "off_trail_pct": 59,
+   "straight_mi": 1.5,
+   "lift": true
+  },
+  "hurricane_ridge::Hurricane Hill": {
+   "one_way_mi": 4.7,
+   "round_trip_mi": 9.3,
+   "climb_ft": 500,
+   "lot_ft": 5236,
+   "from": "lot",
+   "off_trail_pct": 63,
+   "straight_mi": 3.6,
+   "lift": false
+  },
+  "hurricane_ridge::Sunrise Ridge / Steeple Rock": {
+   "one_way_mi": 2.0,
+   "round_trip_mi": 4.0,
+   "climb_ft": 600,
+   "lot_ft": 5236,
+   "from": "lot",
+   "off_trail_pct": 42,
+   "straight_mi": 1.5,
+   "lift": false
+  },
+  "hurricane_ridge::Mt Angeles west side / Super Bowl": {
+   "one_way_mi": 2.8,
+   "round_trip_mi": 5.5,
+   "climb_ft": 1200,
+   "lot_ft": 5236,
+   "from": "lot",
+   "off_trail_pct": 2,
+   "straight_mi": 2.2,
+   "lift": false
+  },
+  "washington_pass::Birthday Tour (Blue Lake to Spire Gully / Early Winters)": {
+   "one_way_mi": 1.6,
+   "round_trip_mi": 3.3,
+   "climb_ft": 1800,
+   "lot_ft": 5387,
+   "from": "lot",
+   "off_trail_pct": 15,
+   "straight_mi": 0.8,
+   "lift": false
+  },
+  "washington_pass::Silver Star Mountain": {
+   "one_way_mi": 4.9,
+   "round_trip_mi": 9.8,
+   "climb_ft": 5400,
+   "lot_ft": 3432,
+   "from": "lot",
+   "off_trail_pct": 100,
+   "straight_mi": 3.5,
+   "lift": false
+  },
+  "washington_pass::Cutthroat Pass / Cutthroat Peak": {
+   "one_way_mi": 3.4,
+   "round_trip_mi": 6.7,
+   "climb_ft": 2300,
+   "lot_ft": 4482,
+   "from": "lot",
+   "off_trail_pct": 74,
+   "straight_mi": 2.5,
+   "lift": false
+  },
+  "mt_hood::Palmer Snowfield to Illumination Saddle": {
+   "one_way_mi": 3.1,
+   "round_trip_mi": 6.2,
+   "climb_ft": 3400,
+   "lot_ft": 5938,
+   "from": "lot",
+   "off_trail_pct": 28,
+   "straight_mi": 2.4,
+   "lift": false
+  },
+  "mt_hood::White River Canyon": {
+   "one_way_mi": 3.1,
+   "round_trip_mi": 6.3,
+   "climb_ft": 2700,
+   "lot_ft": 4298,
+   "from": "lot",
+   "off_trail_pct": 51,
+   "straight_mi": 2.5,
+   "lift": false
+  },
+  "mt_hood::Mt Hood south side (Hogsback) ski descent": {
+   "one_way_mi": 4.8,
+   "round_trip_mi": 9.6,
+   "climb_ft": 5300,
+   "lot_ft": 5938,
+   "from": "lot",
+   "off_trail_pct": 43,
+   "straight_mi": 3.1,
+   "lift": false
+  },
+  "sea_to_sky::Flute Bowl via Whistler Mountain": {
+   "one_way_mi": 6.3,
+   "round_trip_mi": 12.6,
+   "climb_ft": 4400,
+   "lot_ft": 2215,
+   "from": "lot",
+   "off_trail_pct": 21,
+   "straight_mi": 4.9,
+   "lift": true
+  },
+  "sea_to_sky::Spearhead Col via Blackcomb (Decker Glacier)": {
+   "one_way_mi": 5.3,
+   "round_trip_mi": 10.5,
+   "climb_ft": 5800,
+   "lot_ft": 2244,
+   "from": "lot",
+   "off_trail_pct": 12,
+   "straight_mi": 4.2,
+   "lift": true
+  },
+  "sea_to_sky::Cerise Creek to Keith's Hut (Duffey Lake Road)": {
+   "one_way_mi": 3.5,
+   "round_trip_mi": 7.1,
+   "climb_ft": 3400,
+   "lot_ft": 4567,
+   "from": "trailhead",
+   "off_trail_pct": 100,
+   "straight_mi": 2.7,
+   "lift": false
+  },
+  "central_oregon::Tumalo Mountain (Dutchman Flat)": {
+   "one_way_mi": 1.3,
+   "round_trip_mi": 2.5,
+   "climb_ft": 1400,
+   "lot_ft": 5463,
+   "from": "trailhead",
+   "off_trail_pct": 100,
+   "straight_mi": 0.8,
+   "lift": false
+  },
+  "central_oregon::Tam McArthur Rim (Three Creek)": {
+   "one_way_mi": 4.1,
+   "round_trip_mi": 8.2,
+   "climb_ft": 2400,
+   "lot_ft": 4970,
+   "from": "trailhead",
+   "off_trail_pct": 14,
+   "straight_mi": 2.8,
+   "lift": false
+  },
+  "central_oregon::Broken Top crater": {
+   "one_way_mi": 5.8,
+   "round_trip_mi": 11.6,
+   "climb_ft": 2800,
+   "lot_ft": 5463,
+   "from": "trailhead",
+   "off_trail_pct": 97,
+   "straight_mi": 4.4,
+   "lift": false
+  }
+ }
+}

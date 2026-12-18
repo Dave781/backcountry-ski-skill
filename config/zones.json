@@ -1,0 +1,2581 @@
+{
+  "_comment": "Zones within ~3h of Seattle. Coordinates are approximate trailhead/forecast points - verify in CalTopo/onX before driving. drive_hours = typical early-weekend-morning time from Seattle with no incidents; add 30-60 min for I-90/US-2 weekend traffic. Tours carry objective coordinates (approximate), ATES and onX zone from config/onx_zones.json, guide levels where a published guide states one, and Strava keywords for history matching.",
+  "home": {
+    "name": "Seattle",
+    "lat": 47.6062,
+    "lon": -122.3321
+  },
+  "max_drive_hours": 3.0,
+  "danger_names": {
+    "-1": "No Rating",
+    "0": "No Rating",
+    "1": "Low",
+    "2": "Moderate",
+    "3": "Considerable",
+    "4": "High",
+    "5": "Extreme"
+  },
+  "zones": [
+    {
+      "id": "snoqualmie",
+      "name": "Snoqualmie Pass",
+      "tier": "core",
+      "nwac_zone_id": 3028,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/snoqualmie-pass",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/alpental",
+        "https://nwac.us/weather/stations/snoqualmie-pass"
+      ],
+      "tay_region_id": 6,
+      "drive_hours": 1.0,
+      "drive_miles": 52,
+      "drive_note": "I-90 Exit 52/53. Alpental lot fills by ~7:30 on weekend powder days; PCT (Exit 52 N) lot is the Kendall/Commonwealth start. Traction tires often required over the pass.",
+      "nws": {
+        "office": "SEW",
+        "x": 152,
+        "y": 54,
+        "lat": 47.4245,
+        "lon": -121.4133,
+        "label": "Snoqualmie Pass (~3,100 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "672:WA:SNTL",
+          "name": "Olallie Meadows",
+          "elev_ft": 4010
+        },
+        {
+          "triplet": "788:WA:SNTL",
+          "name": "Stampede Pass",
+          "elev_ft": 3850
+        },
+        {
+          "triplet": "899:WA:SNTL",
+          "name": "Tinkham Creek",
+          "elev_ft": 3000
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "672:WA:SNTL",
+        "min": 30,
+        "good": 50
+      },
+      "opensnow_slugs": [
+        "summitatsnoqualmiealpental"
+      ],
+      "resorts": [
+        {
+          "name": "The Summit at Snoqualmie / Alpental",
+          "pass": "Ikon",
+          "report_url": "https://www.summitatsnoqualmie.com/alpental/mountain-report"
+        }
+      ],
+      "access_notes": [
+        "Alpental backcountry (Source Lake, Snow Lake Divide, Pineapple Pass) is accessed from the upper Alpental lot via the Alpental Valley - uphill travel within the ski area boundary follows the resort's uphill policy.",
+        "Hyak/Summit East sidecountry and Mt Catherine start from the Hyak lot (Exit 54)."
+      ],
+      "tours": [
+        {
+          "name": "Kendall Knob / Kendall Trees (Commonwealth Basin)",
+          "trailhead": [
+            47.4284,
+            -121.4133
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "W"
+          ],
+          "elev_ft": [
+            3000,
+            5400
+          ],
+          "character": "Mellow-to-moderate tree skiing, the early-season staple; short approach from the PCT lot.",
+          "hazards": "Kendall Peak avalanche paths above the knob; stay in the trees when danger is up.",
+          "best": "Early season and storm days",
+          "objective": [
+            47.44,
+            -121.385
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Commonwealth East"
+          },
+          "guide_level": "beginner",
+          "guide_level_source": "Bynum guide",
+          "peak": "Kendall Peak",
+          "strava_kw": [
+            "kendall"
+          ]
+        },
+        {
+          "name": "Source Lake / Pineapple Pass / Chair Peak basin",
+          "trailhead": [
+            47.4448,
+            -121.4245
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            3200,
+            5600
+          ],
+          "character": "The classic Alpental Valley tour: big bowls and couloirs under Chair Peak and The Tooth.",
+          "hazards": "Serious avalanche terrain with overhead exposure the whole way up the valley; Low/Moderate days only.",
+          "best": "Mid-winter stable days, spring",
+          "objective": [
+            47.455,
+            -121.456
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Source Lake South"
+          },
+          "guide_level": "intermediate",
+          "guide_level_source": "Bynum guide",
+          "peak": "Chair Peak",
+          "strava_kw": [
+            "pineapple",
+            "source lake",
+            "chair peak"
+          ],
+          "links": [
+            {
+              "label": "Skimo Co guide",
+              "url": "https://skimo.co/chair-peak-circumnavigation"
+            }
+          ]
+        },
+        {
+          "name": "Snow Lake via Alpental Valley",
+          "trailhead": [
+            47.4448,
+            -121.4245
+          ],
+          "aspects": [
+            "N",
+            "NW"
+          ],
+          "elev_ft": [
+            3200,
+            4400
+          ],
+          "character": "North-facing shaded powder off the Snow Lake Divide; cold snow lingers here.",
+          "hazards": "Divide slopes and the lake's cliff band; valley exposure on the approach.",
+          "best": "Mid-winter",
+          "objective": [
+            47.467,
+            -121.463
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Chair North + Snow Lake"
+          },
+          "strava_kw": [
+            "snow lake"
+          ]
+        },
+        {
+          "name": "Snoqualmie Mountain via the Phantom",
+          "trailhead": [
+            47.4448,
+            -121.4245
+          ],
+          "objective": [
+            47.4587,
+            -121.4162
+          ],
+          "aspects": [
+            "SE",
+            "S"
+          ],
+          "elev_ft": [
+            3200,
+            6278
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Snoqualmie Mountain + Phantom"
+          },
+          "peak": "Snoqualmie Mountain",
+          "character": "South-side climb to the highest summit at the pass by the Phantom slide path, with a long fall-line descent back to the Alpental lot.",
+          "hazards": "The Phantom is a large avalanche path that runs to the valley floor; sun-affected in spring.",
+          "best": "Stable mid-winter, spring corn",
+          "strava_kw": [
+            "snoqualmie peak",
+            "snoqualmie mountain",
+            "phantom"
+          ]
+        },
+        {
+          "name": "Slot Couloir (Snoqualmie Mountain north side)",
+          "trailhead": [
+            47.4448,
+            -121.4245
+          ],
+          "objective": [
+            47.4615,
+            -121.4175
+          ],
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            3200,
+            6278
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Snoqualmie Mountain North"
+          },
+          "guide_level": "advanced",
+          "guide_level_source": "Bynum guide",
+          "peak": "Snoqualmie Mountain",
+          "character": "The pass's signature steep line: a walled north couloir off Snoqualmie Mountain into Thunder Creek, then out by the Alpental valley.",
+          "hazards": "Committing and steep with no escape; wind slab at the entrance; long exit.",
+          "best": "Stable mid-winter",
+          "strava_kw": [
+            "slot",
+            "snot"
+          ],
+          "strava_geo": false,
+          "links": [
+            {
+              "label": "Skimo Co guide",
+              "url": "https://skimo.co/slot-couloir-snoqualmie-washington"
+            }
+          ]
+        },
+        {
+          "name": "Red Mountain / Commonwealth Basin",
+          "trailhead": [
+            47.4284,
+            -121.4133
+          ],
+          "objective": [
+            47.4555,
+            -121.393
+          ],
+          "aspects": [
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elev_ft": [
+            3000,
+            5890
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Commonwealth West"
+          },
+          "peak": "Red Mountain",
+          "character": "Up Commonwealth Basin to Red Mountain's southwest face; a quieter intermediate-to-steep day than the Alpental valley.",
+          "hazards": "Wind slabs and cornices on every aspect of this basin; the southwest face is one big open slope.",
+          "best": "Stable mid-winter, spring",
+          "strava_kw": [
+            "red mountain",
+            "commonwealth"
+          ]
+        },
+        {
+          "name": "Mt Catherine",
+          "trailhead": [
+            47.393,
+            -121.392
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            2600,
+            5000
+          ],
+          "character": "Low-angle glades and open shots - a go-to when NWAC says Considerable.",
+          "hazards": "Limited; a few steeper rolls near the summit.",
+          "best": "High-danger days, low-vis days",
+          "objective": [
+            47.357,
+            -121.427
+          ],
+          "ates": 1,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Mount Catherine"
+          },
+          "peak": "Mount Catherine",
+          "strava_kw": [
+            "catherine"
+          ]
+        },
+        {
+          "name": "Roaring Ridge",
+          "trailhead": [
+            47.393,
+            -121.392
+          ],
+          "objective": [
+            47.356,
+            -121.401
+          ],
+          "aspects": [
+            "W",
+            "NW",
+            "N"
+          ],
+          "elev_ft": [
+            2600,
+            4960
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Roaring Ridge"
+          },
+          "character": "South of Hyak past Nordic Pass: glades and small bowls on the ridge's shaded side, far quieter than the Hyak laps.",
+          "hazards": "Open bowls near the ridge crest; long flat exit on the road.",
+          "best": "Mid-winter, storm days",
+          "strava_kw": [
+            "roaring"
+          ]
+        },
+        {
+          "name": "Rampart Ridge / Mt Margaret",
+          "trailhead": [
+            47.39,
+            -121.38
+          ],
+          "objective": [
+            47.403,
+            -121.36
+          ],
+          "aspects": [
+            "W",
+            "NW",
+            "N"
+          ],
+          "elev_ft": [
+            2600,
+            5500
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Lower Rampart + Margaret"
+          },
+          "peak": "Mount Margaret",
+          "character": "East of Hyak from the Gold Creek side: road and ridge approach to gladed west and north slopes above Lake Lillian.",
+          "hazards": "Open bowls near the ridge; long road sections.",
+          "best": "Mid-winter",
+          "strava_kw": [
+            "rampart",
+            "margaret"
+          ]
+        },
+        {
+          "name": "Silver Peak",
+          "trailhead": [
+            47.393,
+            -121.392
+          ],
+          "aspects": [
+            "E",
+            "S",
+            "SW",
+            "W"
+          ],
+          "elev_ft": [
+            2600,
+            5600
+          ],
+          "character": "Longer day from Hyak via the Mt Catherine road / PCT; big open bowls off the summit.",
+          "hazards": "Open bowls are wind-affected and sun-affected; cornices on the ridge.",
+          "best": "Stable mid-winter, spring corn",
+          "objective": [
+            47.335,
+            -121.461
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Silver Peak"
+          },
+          "peak": "Silver Peak",
+          "strava_kw": [
+            "silver peak"
+          ]
+        },
+        {
+          "name": "Granite Mountain (Exit 47)",
+          "trailhead": [
+            47.3978,
+            -121.4862
+          ],
+          "aspects": [
+            "S",
+            "SE"
+          ],
+          "elev_ft": [
+            1900,
+            5600
+          ],
+          "character": "3,700 ft of south-facing fall-line; a spring corn classic.",
+          "hazards": "The Granite Mountain avalanche path is a known killer in winter - spring only, early start, off by noon.",
+          "best": "Spring (Mar-May) only",
+          "objective": [
+            47.4176,
+            -121.485
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "snoqualmie-pass",
+            "zone": "Granite Mountain South"
+          },
+          "peak": "Granite Mountain",
+          "strava_kw": [
+            "granite"
+          ]
+        },
+        {
+          "name": "Hyak / Hidden Valley sidecountry",
+          "trailhead": [
+            47.393,
+            -121.392
+          ],
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            2600,
+            3800
+          ],
+          "character": "Short, forgiving laps east of Summit East; headlamp-friendly.",
+          "hazards": "Minimal.",
+          "best": "After-work laps, early season",
+          "objective": [
+            47.381,
+            -121.411
+          ],
+          "ates": null,
+          "guide_level": "beginner",
+          "guide_level_source": "Bynum guide",
+          "peak": "Mount Hyak",
+          "strava_kw": [
+            "hyak"
+          ],
+          "links": [
+            {
+              "label": "Summit uphill policy",
+              "url": "https://summitatsnoqualmie.com/uphill-travel-policy"
+            }
+          ],
+          "terrain_est": 1
+        },
+        {
+          "name": "Summit West uphill laps",
+          "trailhead": [
+            47.4245,
+            -121.417
+          ],
+          "objective": [
+            47.4205,
+            -121.428
+          ],
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            3000,
+            3765
+          ],
+          "ates": null,
+          "kind": "resort uphill",
+          "character": "Skin the resort's designated uphill route at Summit West; night laps when the Summit allows them. Needs the Summit's uphill pass.",
+          "hazards": "Groomers, snowcats and downhill traffic; the route and hours change.",
+          "best": "Weeknights, high avalanche danger days",
+          "strava_kw": [
+            "night laps",
+            "evening laps",
+            "uphill"
+          ],
+          "links": [
+            {
+              "label": "Summit uphill policy",
+              "url": "https://summitatsnoqualmie.com/uphill-travel-policy"
+            }
+          ],
+          "terrain_est": 1
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          2500,
+          4000
+        ],
+        "middle": [
+          4000,
+          5500
+        ],
+        "upper": [
+          5500,
+          6500
+        ]
+      },
+      "short": "Snoqualmie",
+      "trailhead_ft": 3000,
+      "trailhead_label": "Snoqualmie",
+      "chart_ref": true,
+      "kyle_url": "https://www.whereiskylemiller.com/ski-tours-around-snoqualmie-pass/"
+    },
+    {
+      "id": "stevens",
+      "name": "Stevens Pass",
+      "tier": "core",
+      "nwac_zone_id": 3024,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/stevens-pass",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/stevens-pass-schmidt-haus",
+        "https://nwac.us/weather/stations/stevens-ski-area",
+        "https://nwac.us/weather/stations/berne"
+      ],
+      "tay_region_id": 5,
+      "drive_hours": 1.75,
+      "drive_miles": 80,
+      "drive_note": "US 2 via Monroe/Skykomish. Skyline lot (north side of US 2 at the pass) is small and fills early. Stevens Pass resort is Epic, not on Dave's passes.",
+      "nws": {
+        "office": "OTX",
+        "x": 25,
+        "y": 115,
+        "lat": 47.7462,
+        "lon": -121.0859,
+        "label": "Stevens Pass (~4,060 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "791:WA:SNTL",
+          "name": "Stevens Pass",
+          "elev_ft": 3940
+        },
+        {
+          "triplet": "478:WA:SNTL",
+          "name": "Fish Lake (east side)",
+          "elev_ft": 3440
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "791:WA:SNTL",
+        "min": 30,
+        "good": 50
+      },
+      "opensnow_slugs": [
+        "stevenspass"
+      ],
+      "resorts": [
+        {
+          "name": "Stevens Pass",
+          "pass": "Epic (not held)",
+          "report_url": "https://www.stevenspass.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx"
+        }
+      ],
+      "access_notes": [
+        "Smithbrook Road (Yodelin, Lichtenberg, Lake Valhalla) is gated in winter; park at the plowed pullout on US 2 and skin the road.",
+        "Big Chief / Cowboy / Union are reached through the resort's backcountry access gates - follow their open/closed status."
+      ],
+      "tours": [
+        {
+          "name": "Skyline Ridge / Skyline Lake",
+          "trailhead": [
+            47.7462,
+            -121.088
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            4050,
+            5100
+          ],
+          "character": "The Stevens quick hit: short climb to Skyline Lake, laps on the ridge and into the trees above Nason Creek.",
+          "hazards": "Wind slabs on the ridge; terrain traps toward the creek.",
+          "best": "Storm days, short days",
+          "objective": [
+            47.757,
+            -121.096
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Skyline"
+          },
+          "guide_level": "beginner",
+          "guide_level_source": "Bynum guide",
+          "strava_kw": [
+            "skyline"
+          ]
+        },
+        {
+          "name": "Yodelin",
+          "trailhead": [
+            47.7637,
+            -121.0337
+          ],
+          "objective": [
+            47.775,
+            -121.04
+          ],
+          "aspects": [
+            "W",
+            "NW"
+          ],
+          "elev_ft": [
+            4000,
+            5300
+          ],
+          "ates": 1,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Yodelin"
+          },
+          "guide_level": "beginner",
+          "guide_level_source": "Bynum guide",
+          "character": "Old ski-area clearings and big trees just east of the pass; low-angle, short, and popular.",
+          "hazards": "The 1971 Yodelin slide path is nearby; stay on the mapped low-angle lines.",
+          "best": "Storm days, high-danger days",
+          "strava_kw": [
+            "yodelin"
+          ]
+        },
+        {
+          "name": "Lake Valhalla / Mt McCausland",
+          "trailhead": [
+            47.785,
+            -121.037
+          ],
+          "aspects": [
+            "N",
+            "E",
+            "S"
+          ],
+          "elev_ft": [
+            4000,
+            5700
+          ],
+          "character": "Mellow PCT-corridor touring with moderate shots off McCausland.",
+          "hazards": "Modest; wind slabs on McCausland.",
+          "best": "Considerable days, low-vis",
+          "objective": [
+            47.789,
+            -121.089
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Valhalla"
+          },
+          "peak": "Mount McCausland",
+          "strava_kw": [
+            "valhalla",
+            "mccausland"
+          ]
+        },
+        {
+          "name": "Lichtenberg Mountain",
+          "trailhead": [
+            47.785,
+            -121.037
+          ],
+          "aspects": [
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elev_ft": [
+            3200,
+            5844
+          ],
+          "character": "From Smithbrook Road: south-side faces, ribs and glades above Lake Valhalla.",
+          "hazards": "Large open south faces that slide; sun crusts.",
+          "best": "Mid-winter Low/Moderate",
+          "objective": [
+            47.797,
+            -121.094
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Lichtenberg"
+          },
+          "peak": "Lichtenberg Mountain",
+          "strava_kw": [
+            "lichtenberg"
+          ]
+        },
+        {
+          "name": "Arrowhead Mountain",
+          "trailhead": [
+            47.7697,
+            -121.0126
+          ],
+          "objective": [
+            47.748,
+            -120.992
+          ],
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            2800,
+            6030
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Arrowhead Mountain"
+          },
+          "peak": "Arrowhead Mountain",
+          "character": "Old-growth glades above the Great Northern tunnel, east of the pass; north-facing and sheltered.",
+          "hazards": "Steeper faces past the ridge toward Jim Hill; tree wells.",
+          "best": "Storm days, mid-winter",
+          "strava_kw": [
+            "arrowhead"
+          ]
+        },
+        {
+          "name": "Jim Hill Mountain (Lanham Lake)",
+          "trailhead": [
+            47.7697,
+            -121.0126
+          ],
+          "aspects": [
+            "N",
+            "NW"
+          ],
+          "elev_ft": [
+            2800,
+            6700
+          ],
+          "character": "3,900 ft north-facing descent through old growth and the upper bowl - the big Stevens day.",
+          "hazards": "Upper bowl and the Lanham headwall are serious; cornices.",
+          "best": "Stable mid-winter, spring",
+          "objective": [
+            47.733,
+            -120.992
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Jim Hill Mountain"
+          },
+          "guide_level": "intermediate",
+          "guide_level_source": "Bynum guide",
+          "peak": "Jim Hill Mountain",
+          "strava_kw": [
+            "jim hill",
+            "lanham"
+          ]
+        },
+        {
+          "name": "Heather Ridge extension",
+          "trailhead": [
+            47.7462,
+            -121.088
+          ],
+          "aspects": [
+            "N",
+            "NW",
+            "E"
+          ],
+          "elev_ft": [
+            4050,
+            5300
+          ],
+          "character": "Continue past Skyline Lake along the ridge toward Heather Ridge for longer N-facing runs.",
+          "hazards": "Ridge cornices, convex rolls.",
+          "best": "Mid-winter",
+          "objective": [
+            47.768,
+            -121.11
+          ],
+          "ates": null,
+          "strava_kw": [
+            "heather ridge"
+          ],
+          "links": [
+            {
+              "label": "Powder Project",
+              "url": "https://www.powderproject.com/trail/7000572/heather-ridge-ascent"
+            }
+          ],
+          "terrain_est": 2
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          3000,
+          5000
+        ],
+        "middle": [
+          5000,
+          6000
+        ],
+        "upper": [
+          6000,
+          7000
+        ]
+      },
+      "short": "Stevens",
+      "trailhead_ft": 4060,
+      "trailhead_label": "Stevens",
+      "chart_ref": true,
+      "kyle_url": "https://www.whereiskylemiller.com/ski-tours-stevens-pass/"
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal Mountain / SR 410 corridor",
+      "tier": "core",
+      "nwac_zone_id": 3023,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/west-slopes-south",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/crystal-mt-ski-area",
+        "https://nwac.us/weather/stations/crystal-mt-green-valley",
+        "https://nwac.us/weather/stations/chinook-pass"
+      ],
+      "tay_region_id": 7,
+      "drive_hours": 2.0,
+      "drive_miles": 90,
+      "drive_note": "SR 410 via Enumclaw; SR 410 is plowed to Crystal Mountain Blvd and closed beyond (Chinook/Cayuse) in winter. Crystal is Ikon. Base elevation 4,400 ft.",
+      "nws": {
+        "office": "SEW",
+        "x": 144,
+        "y": 31,
+        "lat": 46.928,
+        "lon": -121.504,
+        "label": "Crystal Mountain upper (~6,800 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "418:WA:SNTL",
+          "name": "Corral Pass",
+          "elev_ft": 5810
+        },
+        {
+          "triplet": "642:WA:SNTL",
+          "name": "Morse Lake",
+          "elev_ft": 5400
+        },
+        {
+          "triplet": "1085:WA:SNTL",
+          "name": "Cayuse Pass",
+          "elev_ft": 5260
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "642:WA:SNTL",
+        "min": 30,
+        "good": 55
+      },
+      "opensnow_slugs": [
+        "crystalmountain"
+      ],
+      "resorts": [
+        {
+          "name": "Crystal Mountain",
+          "pass": "Ikon",
+          "report_url": "https://www.crystalmountainresort.com/the-mountain/mountain-report"
+        }
+      ],
+      "access_notes": [
+        "Crystal's Southback and Northway sidecountry are inside the boundary and gate-controlled; Bullion Basin / East Peak are true backcountry outside the boundary.",
+        "Chinook Pass (SR 410) and Cayuse (SR 123) reopen in spring - Sheep Lake / Naches Peak tours become possible then."
+      ],
+      "tours": [
+        {
+          "name": "Bullion Basin / Blue Bell Pass / Crown Point",
+          "trailhead": [
+            46.9357,
+            -121.4738
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elev_ft": [
+            4400,
+            6400
+          ],
+          "character": "The Crystal backcountry classic from the base lots: basin laps, the PCT ridge, and the east-side bowls toward Norse Peak.",
+          "hazards": "Wind-loaded ridges; Bullion headwall; terrain traps in the basin floor.",
+          "best": "Mid-winter, especially when east winds keep Crystal's snow cold",
+          "objective": [
+            46.938,
+            -121.452
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "crystal-mountain",
+            "zone": "Bullion Basin"
+          },
+          "strava_kw": [
+            "bullion"
+          ],
+          "links": [
+            {
+              "label": "Powder Project",
+              "url": "https://www.powderproject.com/trail/7000578/bullion-basin-ascent"
+            }
+          ]
+        },
+        {
+          "name": "Cement Basin",
+          "trailhead": [
+            46.9357,
+            -121.4738
+          ],
+          "objective": [
+            46.952,
+            -121.452
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S"
+          ],
+          "elev_ft": [
+            4400,
+            6200
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "crystal-mountain",
+            "zone": "Cement Basin"
+          },
+          "character": "North of Bullion: quick access from the base lots to three open bowls; one of the most-skied Crystal tours.",
+          "hazards": "Many parties on one slope; wind-loaded bowls.",
+          "best": "Mid-winter",
+          "strava_kw": [
+            "cement"
+          ]
+        },
+        {
+          "name": "Norse Peak / Crow Basin",
+          "trailhead": [
+            46.968,
+            -121.483
+          ],
+          "aspects": [
+            "E",
+            "NE",
+            "SE"
+          ],
+          "elev_ft": [
+            4100,
+            6800
+          ],
+          "character": "Longer approach to big east-facing bowls north of the resort; quiet.",
+          "hazards": "Large open bowls, cornices; wind slab prone.",
+          "best": "Stable mid-winter, spring",
+          "objective": [
+            46.966,
+            -121.44
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "crystal-mountain",
+            "zone": "Crow Basin"
+          },
+          "peak": "Norse Peak",
+          "strava_kw": [
+            "norse",
+            "crow basin"
+          ]
+        },
+        {
+          "name": "East Peak sidecountry (outside the boundary)",
+          "trailhead": [
+            46.9357,
+            -121.4738
+          ],
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            5200,
+            6500
+          ],
+          "character": "Short skin from the top of the resort's gate to north-facing shots back toward the base - a lift-assisted half day on the Ikon pass.",
+          "hazards": "Commits you to avalanche terrain immediately; check gate status and NWAC.",
+          "best": "Resort days with Low/Moderate danger",
+          "objective": [
+            46.948,
+            -121.468
+          ],
+          "ates": null,
+          "guide_level": "beginner to intermediate",
+          "guide_level_source": "Bynum guide",
+          "strava_kw": [
+            "east peak"
+          ],
+          "terrain_est": 2
+        },
+        {
+          "name": "Crystal Lakes / Crystal Peak (MRNP)",
+          "trailhead": [
+            46.9224,
+            -121.5337
+          ],
+          "aspects": [
+            "N",
+            "NW"
+          ],
+          "elev_ft": [
+            3600,
+            6600
+          ],
+          "character": "Shaded north aspect inside the park off SR 410; cold snow, moderate glades to steeper upper basin.",
+          "hazards": "Upper basin slopes and the peak's north face.",
+          "best": "Mid-winter",
+          "objective": [
+            46.915,
+            -121.513
+          ],
+          "ates": null,
+          "peak": "Crystal Peak",
+          "strava_kw": [
+            "crystal lakes",
+            "crystal peak"
+          ],
+          "terrain_est": 2
+        },
+        {
+          "name": "Castle Mountain East (Corral Pass Road)",
+          "trailhead": [
+            47.009,
+            -121.533
+          ],
+          "objective": [
+            47.0,
+            -121.445
+          ],
+          "aspects": [
+            "NE"
+          ],
+          "elev_ft": [
+            2700,
+            6400
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "crystal-mountain",
+            "zone": "Castle Mountain East"
+          },
+          "peak": "Castle Mountain",
+          "character": "Skin the closed Corral Pass Road to wide east-side bowls and chutes; long approach, few people.",
+          "hazards": "Long road day; steep chutes on the north and west sides.",
+          "best": "Mid-winter with a low snow line",
+          "strava_kw": [
+            "castle",
+            "corral"
+          ]
+        },
+        {
+          "name": "Sheep Lake / Naches Peak (Chinook Pass)",
+          "trailhead": [
+            46.872,
+            -121.516
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            5400,
+            6450
+          ],
+          "character": "Spring-only once WSDOT opens SR 410 to Chinook; mellow corn skiing with a view.",
+          "hazards": "Cornices along the Naches ridge; wet slides in afternoon sun.",
+          "best": "Spring (May-June)",
+          "objective": [
+            46.877,
+            -121.5
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "crystal-mountain",
+            "zone": "Sheep Lake Bowl"
+          },
+          "peak": "Naches Peak",
+          "strava_kw": [
+            "sheep lake",
+            "naches",
+            "chinook"
+          ],
+          "links": [
+            {
+              "label": "Skimo Co guide",
+              "url": "https://skimo.co/washington-sheep-lake-couloir"
+            }
+          ],
+          "road_gate": {
+            "wsdot_pass": "Chinook",
+            "fallback": "spring_only"
+          }
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          3500,
+          5500
+        ],
+        "middle": [
+          5500,
+          6500
+        ],
+        "upper": [
+          6500,
+          8000
+        ]
+      },
+      "short": "Crystal / SR 410",
+      "trailhead_ft": 4400,
+      "trailhead_label": "Crystal base",
+      "chart_ref": true,
+      "kyle_url": "https://www.whereiskylemiller.com/crystal-mountain-backcountry/"
+    },
+    {
+      "id": "rainier_paradise",
+      "name": "Mount Rainier - Paradise",
+      "tier": "mid",
+      "nwac_zone_id": 3023,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/west-slopes-south",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/paradise",
+        "https://nwac.us/weather/stations/camp-muir"
+      ],
+      "tay_region_id": 7,
+      "drive_hours": 2.5,
+      "drive_miles": 105,
+      "drive_note": "SR 7/706 via Elbe and Ashford to the Nisqually entrance. The Longmire gate opens when the road is plowed (often 9-10 am) and closes in late afternoon - everyone must be below the gate by then. Chains must be carried Nov 1 - May 1.",
+      "nws": {
+        "office": "SEW",
+        "x": 136,
+        "y": 26,
+        "lat": 46.786,
+        "lon": -121.735,
+        "label": "Paradise (~5,400 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "679:WA:SNTL",
+          "name": "Paradise",
+          "elev_ft": 5150
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "679:WA:SNTL",
+        "min": 40,
+        "good": 70
+      },
+      "opensnow_slugs": [
+        "paradise"
+      ],
+      "resorts": [],
+      "access_notes": [
+        "Road status: https://www.nps.gov/mora/planyourvisit/road-status.htm (script scrapes it). Stevens Canyon Rd and SR 123/410 inside the park are closed all winter.",
+        "Paradise is the highest-elevation, deepest, and coldest snow in the radius - the place to go when Snoqualmie is raining."
+      ],
+      "tours": [
+        {
+          "name": "Mazama Ridge",
+          "trailhead": [
+            46.7861,
+            -121.7355
+          ],
+          "aspects": [
+            "S",
+            "SW",
+            "W"
+          ],
+          "elev_ft": [
+            5400,
+            5700
+          ],
+          "character": "The Paradise classic: cross the Paradise Valley and lap mellow glades and rolls on the ridge.",
+          "hazards": "Low-angle overall; the Paradise Valley crossing sits under steeper slopes.",
+          "best": "Any winter day the road is open; great in low vis",
+          "objective": [
+            46.79,
+            -121.714
+          ],
+          "ates": null,
+          "strava_kw": [
+            "mazama"
+          ],
+          "terrain_est": 1
+        },
+        {
+          "name": "Edith Creek Basin / Panorama Point",
+          "trailhead": [
+            46.7861,
+            -121.7355
+          ],
+          "aspects": [
+            "S",
+            "SE",
+            "W"
+          ],
+          "elev_ft": [
+            5400,
+            6900
+          ],
+          "character": "Above-treeline bowls right out of the lot; big views, big exposure.",
+          "hazards": "Pan Point slopes avalanche regularly; wind slab, cornice, whiteout navigation.",
+          "best": "Clear, stable days",
+          "objective": [
+            46.803,
+            -121.728
+          ],
+          "ates": null,
+          "strava_kw": [
+            "pan point",
+            "panorama",
+            "edith"
+          ],
+          "terrain_est": 2
+        },
+        {
+          "name": "Muir Snowfield to Camp Muir",
+          "trailhead": [
+            46.7861,
+            -121.7355
+          ],
+          "aspects": [
+            "S"
+          ],
+          "elev_ft": [
+            5400,
+            10080
+          ],
+          "character": "4,700 ft of snowfield to Camp Muir and back - the big spring/early-summer day.",
+          "hazards": "Whiteout navigation (people die here in fog), crevasses off-route, altitude.",
+          "best": "Spring high pressure",
+          "objective": [
+            46.8355,
+            -121.7325
+          ],
+          "ates": null,
+          "strava_kw": [
+            "muir"
+          ],
+          "links": [
+            {
+              "label": "Powder Project",
+              "url": "https://www.powderproject.com/trail/7000318/muir-camp-approach"
+            }
+          ],
+          "terrain_est": 2
+        },
+        {
+          "name": "Tatoosh: Castle / Pinnacle saddle from Narada Falls",
+          "trailhead": [
+            46.7752,
+            -121.7465
+          ],
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            4500,
+            6500
+          ],
+          "character": "Skin up to Reflection Lakes, then north-facing couloirs and bowls off the Tatoosh range - cold shaded snow.",
+          "hazards": "Steep committing lines; the Narada road cut.",
+          "best": "Mid-winter Low/Moderate, spring",
+          "objective": [
+            46.757,
+            -121.733
+          ],
+          "ates": null,
+          "peak": "Pinnacle Peak",
+          "strava_kw": [
+            "tatoosh",
+            "pinnacle"
+          ],
+          "terrain_est": 3
+        },
+        {
+          "name": "Nisqually Chute / Nisqually Glacier",
+          "trailhead": [
+            46.7861,
+            -121.7355
+          ],
+          "aspects": [
+            "S",
+            "SW"
+          ],
+          "elev_ft": [
+            5400,
+            7000
+          ],
+          "character": "Expert-only steep chute off the Nisqually moraine; iconic.",
+          "hazards": "Serious; glacier runout, slab exposure.",
+          "best": "Stable spring",
+          "objective": [
+            46.808,
+            -121.745
+          ],
+          "ates": null,
+          "strava_kw": [
+            "nisqually"
+          ],
+          "links": [
+            {
+              "label": "Powder Project",
+              "url": "https://www.powderproject.com/trail/7000331/nisqually-chute"
+            }
+          ],
+          "terrain_est": 3
+        },
+        {
+          "name": "Inter Glacier / Camp Schurman (White River)",
+          "trailhead": [
+            46.902,
+            -121.643
+          ],
+          "objective": [
+            46.871,
+            -121.732
+          ],
+          "aspects": [
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            4400,
+            9460
+          ],
+          "ates": null,
+          "season": "spring",
+          "peak": "Mount Rainier",
+          "character": "Glacier Basin to the Inter Glacier and Camp Schurman once SR 410 and the White River road open; the Emmons approach.",
+          "hazards": "Glacier travel above Glacier Basin, crevasses, a long day at altitude.",
+          "best": "Late May to July",
+          "strava_kw": [
+            "emmons",
+            "sherman for",
+            "schurman",
+            "inter glacier"
+          ],
+          "terrain_est": 3
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          3500,
+          5500
+        ],
+        "middle": [
+          5500,
+          6500
+        ],
+        "upper": [
+          6500,
+          8000
+        ]
+      },
+      "short": "Paradise",
+      "trailhead_ft": 5400,
+      "trailhead_label": "Paradise",
+      "chart_ref": true,
+      "kyle_url": "https://www.whereiskylemiller.com/ski-touring-in-mount-rainier/"
+    },
+    {
+      "id": "baker",
+      "name": "Mt Baker - Heather Meadows / SR 542",
+      "tier": "mid",
+      "nwac_zone_id": 3021,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/west-slopes-north",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/mt-baker-ski-area"
+      ],
+      "tay_region_id": 1,
+      "drive_hours": 2.75,
+      "drive_miles": 140,
+      "drive_note": "I-5 to Bellingham, then SR 542 (Mt. Baker Hwy) to the ski area's upper lot at Heather Meadows (road ends there in winter; Artist Point is a skin). Mt Baker Ski Area is independent - no Ikon/Epic. Snowiest place in the radius.",
+      "nws": {
+        "office": "SEW",
+        "x": 157,
+        "y": 123,
+        "lat": 48.857,
+        "lon": -121.679,
+        "label": "Heather Meadows (~4,200 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "1011:WA:SNTL",
+          "name": "MF Nooksack",
+          "elev_ft": 4940
+        },
+        {
+          "triplet": "909:WA:SNTL",
+          "name": "Wells Creek",
+          "elev_ft": 4040
+        },
+        {
+          "triplet": "910:WA:SNTL",
+          "name": "Elbow Lake",
+          "elev_ft": 3050
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "909:WA:SNTL",
+        "min": 35,
+        "good": 70
+      },
+      "opensnow_slugs": [
+        "mtbaker"
+      ],
+      "resorts": [
+        {
+          "name": "Mt. Baker Ski Area",
+          "pass": "none (independent)",
+          "report_url": "https://www.mtbaker.us/snow-report/"
+        }
+      ],
+      "access_notes": [
+        "Backcountry lot parking at Heather Meadows fills on weekends; the ski area asks touring parties to use the upper lot and not cross runs.",
+        "Shuksan Arm and the Table Mountain north side are frequent accident sites - read the NWAC zone forecast closely."
+      ],
+      "tours": [
+        {
+          "name": "Herman Saddle / Mt Herman / Bagley Lakes",
+          "trailhead": [
+            48.862,
+            -121.682
+          ],
+          "aspects": [
+            "N",
+            "E",
+            "SE"
+          ],
+          "elev_ft": [
+            4200,
+            6200
+          ],
+          "character": "The Heather Meadows standard: skin past Bagley Lakes to Herman Saddle, lap the bowls and trees back down.",
+          "hazards": "Big slopes above the lakes; Herman's east face.",
+          "best": "Mid-winter",
+          "objective": [
+            48.857,
+            -121.718
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "mount-baker",
+            "zone": "Herman Gulch"
+          },
+          "guide_level": "intermediate",
+          "guide_level_source": "Bynum guide",
+          "peak": "Mount Herman",
+          "strava_kw": [
+            "herman",
+            "bagley"
+          ]
+        },
+        {
+          "name": "Table Mountain / Artist Point",
+          "trailhead": [
+            48.862,
+            -121.682
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "S"
+          ],
+          "elev_ft": [
+            4200,
+            5700
+          ],
+          "character": "Skin the closed road to Artist Point, then shots off Table Mountain's flanks; postcard views of Shuksan and Baker.",
+          "hazards": "Table's north side avalanches often; cornices along the plateau.",
+          "best": "Clear days",
+          "objective": [
+            48.846,
+            -121.692
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "mount-baker",
+            "zone": "Table - SW Face"
+          },
+          "guide_level": "intermediate",
+          "guide_level_source": "Bynum guide",
+          "peak": "Table Mountain",
+          "strava_kw": [
+            "table",
+            "artist point"
+          ]
+        },
+        {
+          "name": "Swift Creek valley",
+          "trailhead": [
+            48.862,
+            -121.682
+          ],
+          "aspects": [
+            "N",
+            "NW",
+            "W"
+          ],
+          "elev_ft": [
+            3500,
+            5000
+          ],
+          "character": "Wind-sheltered trees west of the ski area for storm days.",
+          "hazards": "Terrain traps along the creek; ski area boundary rules.",
+          "best": "Storm days",
+          "objective": [
+            48.838,
+            -121.668
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "mount-baker",
+            "zone": "Swift Creek"
+          },
+          "guide_level": "beginner",
+          "guide_level_source": "Bynum guide",
+          "strava_kw": [
+            "swift"
+          ]
+        },
+        {
+          "name": "Shuksan Arm",
+          "trailhead": [
+            48.862,
+            -121.682
+          ],
+          "objective": [
+            48.843,
+            -121.64
+          ],
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            4200,
+            5900
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "mount-baker",
+            "zone": "Shuksan Arm"
+          },
+          "guide_level": "intermediate",
+          "guide_level_source": "Bynum guide",
+          "character": "The ridge east of the ski area: steep north-side lines toward the White Salmon valley, reached from Austin Pass or the Chair 8 bootpack.",
+          "hazards": "Complex, heavily wind-loaded terrain with a history of serious avalanche accidents; cornices.",
+          "best": "Stable mid-winter",
+          "strava_kw": [
+            "shuksan arm",
+            "the arm"
+          ]
+        },
+        {
+          "name": "Ptarmigan Ridge / Coleman Pinnacle",
+          "trailhead": [
+            48.862,
+            -121.682
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "S"
+          ],
+          "elev_ft": [
+            5000,
+            6400
+          ],
+          "character": "Long high ridge run toward Baker from Artist Point - spring glory.",
+          "hazards": "Remote, exposed, navigation in whiteout.",
+          "best": "Spring high pressure",
+          "objective": [
+            48.82,
+            -121.74
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "mount-baker",
+            "zone": "Ptarmigan Ridge"
+          },
+          "strava_kw": [
+            "ptarmigan",
+            "coleman pinnacle"
+          ]
+        },
+        {
+          "name": "Mt Baker Easton Glacier (Schreibers Meadow)",
+          "trailhead": [
+            48.7068,
+            -121.8126
+          ],
+          "aspects": [
+            "S",
+            "SE"
+          ],
+          "elev_ft": [
+            3300,
+            10781
+          ],
+          "character": "The volcano itself via the Easton; a 2-day or very long 1-day in May-June once FS Rd 13 melts out.",
+          "hazards": "Glacier travel, crevasses, altitude.",
+          "best": "Late spring",
+          "objective": [
+            48.7767,
+            -121.8144
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "mount-baker",
+            "zone": "Mount Baker South"
+          },
+          "season": "spring",
+          "guide_level": "advanced",
+          "guide_level_source": "Bynum guide",
+          "peak": "Mount Baker",
+          "strava_kw": [
+            "easton",
+            "sherman peak",
+            "squak"
+          ]
+        },
+        {
+          "name": "Mt Baker Coleman-Deming (Heliotrope Ridge)",
+          "trailhead": [
+            48.802,
+            -121.896
+          ],
+          "objective": [
+            48.7767,
+            -121.8144
+          ],
+          "aspects": [
+            "NW",
+            "N"
+          ],
+          "elev_ft": [
+            3700,
+            10781
+          ],
+          "ates": 3,
+          "onx": {
+            "region": "mount-baker",
+            "zone": "Mount Baker North"
+          },
+          "season": "spring",
+          "guide_level": "advanced",
+          "guide_level_source": "Bynum guide",
+          "peak": "Mount Baker",
+          "character": "The standard glacier route from Heliotrope Ridge; the Heliotrope Ridge bowls alone make a shorter day.",
+          "hazards": "Glacier travel, crevasses, icefall exposure, altitude.",
+          "best": "May to early July once FR 39 melts out",
+          "strava_kw": [
+            "coleman-deming",
+            "heliotrope"
+          ]
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          2500,
+          4500
+        ],
+        "middle": [
+          4500,
+          5500
+        ],
+        "upper": [
+          5500,
+          7500
+        ]
+      },
+      "short": "Baker",
+      "trailhead_ft": 4200,
+      "trailhead_label": "Heather Meadows",
+      "chart_ref": false,
+      "kyle_url": "https://www.whereiskylemiller.com/ski-tours-near-mt-baker-resort/"
+    },
+    {
+      "id": "white_pass",
+      "name": "White Pass (US 12)",
+      "tier": "mid",
+      "nwac_zone_id": 3023,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/west-slopes-south",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/white-pass"
+      ],
+      "tay_region_id": 7,
+      "drive_hours": 2.75,
+      "drive_miles": 150,
+      "drive_note": "I-5/SR 512/SR 7 to Morton, then US 12 east. White Pass resort is independent (not on Dave's passes). Sits on the crest so it gets east-side-ish drier snow with west-side volume.",
+      "nws": {
+        "office": "SEW",
+        "x": 145,
+        "y": 17,
+        "lat": 46.637,
+        "lon": -121.391,
+        "label": "White Pass summit (~4,500 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "692:WA:SNTL",
+          "name": "Pigtail Peak",
+          "elev_ft": 5800
+        },
+        {
+          "triplet": "863:WA:SNTL",
+          "name": "White Pass E.S.",
+          "elev_ft": 4440
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "863:WA:SNTL",
+        "min": 30,
+        "good": 55
+      },
+      "opensnow_slugs": [
+        "whitepass"
+      ],
+      "resorts": [
+        {
+          "name": "White Pass",
+          "pass": "none (independent)",
+          "report_url": "https://skiwhitepass.com/the-mountain/snow-report"
+        }
+      ],
+      "access_notes": [
+        "Park at the PCT trailhead / Nordic center lot on the north side of US 12 for Hogback."
+      ],
+      "tours": [
+        {
+          "name": "Hogback Mountain",
+          "trailhead": [
+            46.6388,
+            -121.388
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            4500,
+            6789
+          ],
+          "character": "Follow the PCT north then up Hogback's ridge for open NE bowls and glades; the White Pass classic.",
+          "hazards": "Wind slab on the ridge, cornices over the east bowls.",
+          "best": "Mid-winter, spring",
+          "objective": [
+            46.596,
+            -121.412
+          ],
+          "ates": null,
+          "peak": "Hogback Mountain",
+          "strava_kw": [
+            "hogback"
+          ],
+          "terrain_est": 2
+        },
+        {
+          "name": "Round Mountain",
+          "trailhead": [
+            46.6388,
+            -121.388
+          ],
+          "aspects": [
+            "N",
+            "NW"
+          ],
+          "elev_ft": [
+            4500,
+            5970
+          ],
+          "character": "Shorter tree tour north of the pass; good in storms.",
+          "hazards": "Modest.",
+          "best": "Storm days",
+          "objective": [
+            46.667,
+            -121.365
+          ],
+          "ates": null,
+          "peak": "Round Mountain",
+          "strava_kw": [
+            "round mountain"
+          ],
+          "terrain_est": 1
+        },
+        {
+          "name": "Pigtail Peak sidecountry",
+          "trailhead": [
+            46.637,
+            -121.391
+          ],
+          "aspects": [
+            "N",
+            "E",
+            "S"
+          ],
+          "elev_ft": [
+            4500,
+            5990
+          ],
+          "character": "Off the resort's upper mountain; short laps on public land beyond the boundary.",
+          "hazards": "Check resort gate rules.",
+          "best": "Resort days",
+          "objective": [
+            46.622,
+            -121.386
+          ],
+          "ates": null,
+          "peak": "Pigtail Peak",
+          "strava_kw": [
+            "pigtail"
+          ],
+          "terrain_est": 2
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          3500,
+          5500
+        ],
+        "middle": [
+          5500,
+          6500
+        ],
+        "upper": [
+          6500,
+          8000
+        ]
+      },
+      "short": "White Pass",
+      "trailhead_ft": 4500,
+      "trailhead_label": "White Pass",
+      "chart_ref": false
+    },
+    {
+      "id": "blewett_mission",
+      "name": "Blewett Pass / Mission Ridge (East Slopes Central)",
+      "tier": "mid",
+      "nwac_zone_id": 3030,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/east-slopes-central",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/blewett-pass",
+        "https://nwac.us/weather/stations/mission-ridge"
+      ],
+      "tay_region_id": 4,
+      "drive_hours": 2.25,
+      "drive_miles": 110,
+      "drive_note": "I-90 over Snoqualmie, then US 97 north from Cle Elum to Blewett Pass (4,100 ft); Mission Ridge is ~35 min further via Wenatchee. East-side: colder, drier, shallower - the place for cold smoke when the west side is wet, and the place to avoid when it's thin.",
+      "nws": {
+        "office": "OTX",
+        "x": 38,
+        "y": 93,
+        "lat": 47.335,
+        "lon": -120.578,
+        "label": "Blewett Pass (~4,100 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "352:WA:SNTL",
+          "name": "Blewett Pass",
+          "elev_ft": 4240
+        },
+        {
+          "triplet": "832:WA:SNTL",
+          "name": "Trough",
+          "elev_ft": 5480
+        },
+        {
+          "triplet": "507:WA:SNTL",
+          "name": "Grouse Camp",
+          "elev_ft": 5390
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "352:WA:SNTL",
+        "min": 25,
+        "good": 45
+      },
+      "opensnow_slugs": [
+        "missionridge"
+      ],
+      "resorts": [
+        {
+          "name": "Mission Ridge",
+          "pass": "none (independent)",
+          "report_url": "https://www.missionridge.com/snow-report/"
+        }
+      ],
+      "access_notes": [
+        "Blewett summit sno-park (Discover Pass + Sno-Park permit). Persistent weak layers are the East Slopes problem - read NWAC's problem list, not just the color."
+      ],
+      "tours": [
+        {
+          "name": "Tronsen Ridge / Windy Knob",
+          "trailhead": [
+            47.335,
+            -120.578
+          ],
+          "aspects": [
+            "W",
+            "NW",
+            "N"
+          ],
+          "elev_ft": [
+            4100,
+            5700
+          ],
+          "character": "Rolling ridge tour with multiple short drops into the trees.",
+          "hazards": "Modest; a few open rolls.",
+          "best": "Considerable days, low vis",
+          "objective": [
+            47.35,
+            -120.555
+          ],
+          "ates": 1,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Windy Knob"
+          },
+          "strava_kw": [
+            "tronsen",
+            "windy knob"
+          ]
+        },
+        {
+          "name": "Diamond Head",
+          "trailhead": [
+            47.335,
+            -120.578
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            4100,
+            5915
+          ],
+          "character": "The Blewett classic: short approach from the sno-park to open NE bowls and well-spaced trees.",
+          "hazards": "Persistent slab on the NE bowl; wind.",
+          "best": "Jan-Feb cold spells",
+          "objective": [
+            47.312,
+            -120.56
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Diamond Head"
+          },
+          "peak": "Diamond Head",
+          "strava_kw": [
+            "diamond head"
+          ]
+        },
+        {
+          "name": "Mission Ridge sidecountry (Bomber Bowl / Mission Peak)",
+          "trailhead": [
+            47.292,
+            -120.399
+          ],
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elev_ft": [
+            4570,
+            6820
+          ],
+          "character": "Lift-assisted laps off the Mission Ridge boundary into cold north-facing bowls; buy a day ticket.",
+          "hazards": "Check gate status; persistent slabs.",
+          "best": "Cold mid-winter",
+          "objective": [
+            47.28,
+            -120.425
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "washingtons-east-side",
+            "zone": "Mission Ridge"
+          },
+          "peak": "Mission Peak",
+          "strava_kw": [
+            "mission",
+            "goat tour"
+          ]
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          2500,
+          5000
+        ],
+        "middle": [
+          5000,
+          6000
+        ],
+        "upper": [
+          6000,
+          7500
+        ]
+      },
+      "short": "Blewett / Mission",
+      "trailhead_ft": 4100,
+      "trailhead_label": "Blewett Pass",
+      "chart_ref": false
+    },
+    {
+      "id": "hurricane_ridge",
+      "name": "Hurricane Ridge (Olympics)",
+      "tier": "edge",
+      "nwac_zone_id": 3020,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/olympics",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/hurricane-ridge"
+      ],
+      "tay_region_id": 9,
+      "drive_hours": 3.25,
+      "drive_miles": 95,
+      "drive_note": "Edmonds-Kingston or Bainbridge ferry + US 101 to Port Angeles, then the 17-mile Hurricane Ridge Rd (chains required in the vehicle). In winter the road is open limited days (typically Fri-Sun, ~9 am-4 pm) only when plowed and weather allows. Check NPS the night before.",
+      "nws": {
+        "office": "SEW",
+        "x": 92,
+        "y": 93,
+        "lat": 47.969,
+        "lon": -123.498,
+        "label": "Hurricane Ridge (~5,240 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "974:WA:SNTL",
+          "name": "Waterhole",
+          "elev_ft": 5010
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "974:WA:SNTL",
+        "min": 30,
+        "good": 50
+      },
+      "opensnow_slugs": [
+        "hurricaneridge"
+      ],
+      "resorts": [],
+      "access_notes": [
+        "Winter info: https://www.nps.gov/olym/planyourvisit/hurricane-ridge-in-winter.htm (script scrapes it).",
+        "Worth the ferry only on a clear, stable day - the drive is longer than the skiing."
+      ],
+      "tours": [
+        {
+          "name": "Hurricane Hill",
+          "trailhead": [
+            47.969,
+            -123.498
+          ],
+          "aspects": [
+            "N",
+            "E",
+            "S"
+          ],
+          "elev_ft": [
+            5000,
+            5757
+          ],
+          "character": "Ski the closed road west, then the hill's rolling flanks; huge views to the Bailey Range and the Strait.",
+          "hazards": "Modest; a few open slopes on the hill's north side.",
+          "best": "Clear stable days",
+          "objective": [
+            47.99,
+            -123.57
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "olympic-national-park",
+            "zone": "Hurricane Hill South"
+          },
+          "peak": "Hurricane Hill",
+          "strava_kw": [
+            "hurricane hill"
+          ]
+        },
+        {
+          "name": "Sunrise Ridge / Steeple Rock",
+          "trailhead": [
+            47.969,
+            -123.498
+          ],
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elev_ft": [
+            5200,
+            5800
+          ],
+          "character": "Short north-facing shots east of the lodge off Sunrise Ridge.",
+          "hazards": "Cornices on the ridge.",
+          "best": "Mid-winter",
+          "objective": [
+            47.957,
+            -123.47
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "olympic-national-park",
+            "zone": "Sunrise + Cox"
+          },
+          "strava_kw": [
+            "sunrise ridge",
+            "steeple"
+          ]
+        },
+        {
+          "name": "Mt Angeles west side / Super Bowl",
+          "trailhead": [
+            47.969,
+            -123.498
+          ],
+          "aspects": [
+            "W",
+            "NW",
+            "N"
+          ],
+          "elev_ft": [
+            5200,
+            6454
+          ],
+          "character": "Gladed runs into several bowls on the softer west side of Mt Angeles, reached from mile 15 of the Hurricane Ridge road.",
+          "hazards": "Steeper lines off the West Bench; the north side of the mountain is a different, complex zone.",
+          "best": "Storm days when the road is open",
+          "objective": [
+            47.995,
+            -123.47
+          ],
+          "ates": 2,
+          "onx": {
+            "region": "olympic-national-park",
+            "zone": "Angeles West + Super Bowl"
+          },
+          "peak": "Mount Angeles",
+          "strava_kw": [
+            "angeles",
+            "super bowl"
+          ]
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          3000,
+          4500
+        ],
+        "middle": [
+          4500,
+          5500
+        ],
+        "upper": [
+          5500,
+          6500
+        ]
+      },
+      "short": "Hurricane Ridge",
+      "trailhead_ft": 5240,
+      "trailhead_label": "Hurricane Ridge",
+      "chart_ref": false
+    },
+    {
+      "id": "washington_pass",
+      "name": "Washington Pass / SR 20",
+      "tier": "edge",
+      "nwac_zone_id": 3029,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/east-slopes-north",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/washington-pass"
+      ],
+      "tay_region_id": 2,
+      "drive_hours": 3.25,
+      "drive_miles": 165,
+      "drive_note": "SR 20 (North Cascades Hwy) closes for winter, typically late Nov to early or mid May. The skill reads the live WSDOT status each run: open means the tours are considered, closed removes them.",
+      "nws": {
+        "office": "OTX",
+        "x": 46,
+        "y": 149,
+        "lat": 48.524,
+        "lon": -120.654,
+        "label": "Washington Pass (~5,480 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "515:WA:SNTL",
+          "name": "Harts Pass",
+          "elev_ft": 6490
+        },
+        {
+          "triplet": "711:WA:SNTL",
+          "name": "Rainy Pass",
+          "elev_ft": 4880
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "711:WA:SNTL",
+        "min": 30,
+        "good": 50
+      },
+      "opensnow_slugs": [],
+      "resorts": [],
+      "access_notes": [
+        "Opening date comes from the WSDOT pass feed (North Cascades Highway) - the script shows it when WSDOT_ACCESS_CODE is set."
+      ],
+      "tours": [
+        {
+          "name": "Birthday Tour (Blue Lake to Spire Gully / Early Winters)",
+          "trailhead": [
+            48.519,
+            -120.674
+          ],
+          "aspects": [
+            "N",
+            "E",
+            "S"
+          ],
+          "elev_ft": [
+            5200,
+            7200
+          ],
+          "character": "The famous WA Pass spring loop around Liberty Bell: Blue Lake, Spire Col, Spire Gully, back along the highway.",
+          "hazards": "Steep col, cornices, wet slides by afternoon.",
+          "best": "May-June, early start",
+          "objective": [
+            48.51,
+            -120.662
+          ],
+          "ates": null,
+          "strava_kw": [
+            "birthday"
+          ],
+          "terrain_est": 3,
+          "links": [
+            {
+              "label": "Skimo Co guide",
+              "url": "https://skimo.co/the-birthday-tour-washington"
+            }
+          ]
+        },
+        {
+          "name": "Silver Star Mountain",
+          "trailhead": [
+            48.599,
+            -120.586
+          ],
+          "aspects": [
+            "N",
+            "NW"
+          ],
+          "elev_ft": [
+            4500,
+            8876
+          ],
+          "character": "Big glacier-and-couloir day; the East Slopes North crown jewel.",
+          "hazards": "Glacier, steep couloirs, long day.",
+          "best": "May",
+          "objective": [
+            48.548,
+            -120.585
+          ],
+          "ates": null,
+          "peak": "Silver Star Mountain",
+          "strava_kw": [
+            "silver star"
+          ],
+          "terrain_est": 3
+        },
+        {
+          "name": "Cutthroat Pass / Cutthroat Peak",
+          "trailhead": [
+            48.5565,
+            -120.6549
+          ],
+          "aspects": [
+            "S",
+            "E"
+          ],
+          "elev_ft": [
+            4900,
+            6800
+          ],
+          "character": "Mellower PCT-side corn skiing.",
+          "hazards": "Afternoon wet slides.",
+          "best": "May-June",
+          "objective": [
+            48.558,
+            -120.71
+          ],
+          "ates": null,
+          "peak": "Cutthroat Peak",
+          "strava_kw": [
+            "cutthroat"
+          ],
+          "terrain_est": 2
+        }
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          3000,
+          5000
+        ],
+        "middle": [
+          5000,
+          6500
+        ],
+        "upper": [
+          6500,
+          8000
+        ]
+      },
+      "short": "Washington Pass",
+      "trailhead_ft": 5480,
+      "trailhead_label": "Washington Pass",
+      "chart_ref": false,
+      "kyle_url": "https://www.whereiskylemiller.com/ski-tours-on-highway-20/",
+      "road_gate": {
+        "wsdot_pass": "North Cascade",
+        "fallback": "spring_only"
+      }
+    },
+    {
+      "id": "mt_hood",
+      "name": "Mt Hood (Oregon)",
+      "short": "Mt Hood",
+      "tier": "stretch",
+      "nwac_zone_id": 3032,
+      "nwac_url": "https://nwac.us/forecasts/avalanche/mt-hood",
+      "nwac_station_pages": [
+        "https://nwac.us/weather/stations/timberline-upper",
+        "https://nwac.us/weather/stations/mt-hood-meadows"
+      ],
+      "tay_region_id": null,
+      "drive_hours": 4.0,
+      "drive_miles": 235,
+      "drive_note": "I-5 to Portland, then US 26 to Government Camp and Timberline Road. About 4 hours with minimal traffic; Portland traffic can add an hour. Oregon Sno-Park permit required.",
+      "nws": {
+        "office": "PQR",
+        "x": 142,
+        "y": 89,
+        "lat": 45.3311,
+        "lon": -121.711,
+        "label": "Timberline Lodge (~5,900 ft)"
+      },
+      "snotel": [
+        {
+          "triplet": "651:OR:SNTL",
+          "name": "Mt Hood Test Site",
+          "elev_ft": 5370
+        }
+      ],
+      "skiable_depth_in": {
+        "station": "651:OR:SNTL",
+        "min": 40,
+        "good": 70
+      },
+      "opensnow_slugs": [
+        "timberline"
+      ],
+      "resorts": [
+        {
+          "name": "Timberline / Mt Hood Meadows",
+          "pass": "none",
+          "report_url": "https://www.timberlinelodge.com/conditions"
+        }
+      ],
+      "access_notes": [
+        "NWAC forecasts Mt Hood as its own zone. Summit routes need a free climbing permit; check current rules."
+      ],
+      "nwac_bands_ft": {
+        "lower": [
+          3500,
+          5500
+        ],
+        "middle": [
+          5500,
+          6500
+        ],
+        "upper": [
+          6500,
+          8500
+        ]
+      },
+      "trailhead_ft": 5900,
+      "trailhead_label": "Timberline",
+      "chart_ref": false,
+      "tours": [
+        {
+          "name": "Palmer Snowfield to Illumination Saddle",
+          "trailhead": [
+            45.3311,
+            -121.711
+          ],
+          "objective": [
+            45.366,
+            -121.711
+          ],
+          "aspects": [
+            "S",
+            "SW"
+          ],
+          "elev_ft": [
+            5900,
+            9300
+          ],
+          "ates": null,
+          "terrain_est": 2,
+          "peak": "Mount Hood",
+          "character": "Skin the climbers' route beside the Timberline lifts to the top of the Palmer, then on to Illumination Saddle for a long south-facing run.",
+          "hazards": "Whiteout navigation on a featureless slope (the Mt Hood Triangle pulls parties off route), ice, strong wind.",
+          "best": "Clear, stable winter days; spring corn",
+          "strava_kw": [
+            "illumination",
+            "palmer"
+          ]
+        },
+        {
+          "name": "White River Canyon",
+          "trailhead": [
+            45.304,
+            -121.672
+          ],
+          "objective": [
+            45.339,
+            -121.688
+          ],
+          "aspects": [
+            "S",
+            "SE",
+            "W"
+          ],
+          "elev_ft": [
+            4200,
+            7000
+          ],
+          "ates": null,
+          "terrain_est": 2,
+          "peak": null,
+          "character": "From the White River West Sno-Park, tour up the canyon and its moraines for sheltered laps under the mountain's south-east side.",
+          "hazards": "Steep moraine walls that slide; creek holes early season.",
+          "best": "Storm days, mid-winter",
+          "strava_kw": [
+            "white river canyon"
+          ]
+        },
+        {
+          "name": "Mt Hood south side (Hogsback) ski descent",
+          "trailhead": [
+            45.3311,
+            -121.711
+          ],
+          "objective": [
+            45.3736,
+            -121.696
+          ],
+          "aspects": [
+            "S"
+          ],
+          "elev_ft": [
+            5900,
+            11240
+          ],
+          "ates": null,
+          "terrain_est": 3,
+          "season": "spring",
+          "peak": "Mount Hood",
+          "character": "The standard summit route with a ski descent from the Hogsback or the summit in stable spring conditions.",
+          "hazards": "Icefall, fumaroles, a steep icy chute, rockfall as it warms; an alpine start is required.",
+          "best": "April to June",
+          "strava_kw": [
+            "hood summit",
+            "hogsback"
+          ]
+        }
+      ]
+    }
+  ],
+  "stretch_destinations": [
+    {
+      "id": "whistler",
+      "name": "Whistler Blackcomb (BC)",
+      "pass": "Whistler EDGE Card (WA resident)",
+      "drive_hours": 4.5,
+      "note": "Border + Sea-to-Sky; a weekend trip, not a day. Avalanche forecast is Avalanche Canada's Sea-to-Sky region. Blackcomb/Whistler backcountry via Blackcomb Glacier, Flute, Spearhead. Not covered by NWS/NWAC so the script only links.",
+      "links": [
+        "https://avalanche.ca/forecasts/sea-to-sky",
+        "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "https://opensnow.com/location/whistlerblackcomb"
+      ],
+      "avcan_point": {
+        "lat": 50.0601,
+        "lon": -122.9485,
+        "note": "Whistler village; Avalanche Canada Sea to Sky region"
+      }
+    },
+    {
+      "id": "st_helens",
+      "name": "Mt St Helens (Worm Flows)",
+      "pass": "n/a (climbing permit required Apr 1+)",
+      "drive_hours": 3.5,
+      "note": "Spring volcano classic from Marble Mountain Sno-Park. Permits via recreation.gov. Beyond the 3 h radius; listed for spring planning.",
+      "links": [
+        "https://www.fs.usda.gov/recarea/giffordpinchot/recarea/?recid=31562",
+        "https://nwac.us/weather/stations/mt-st-helens"
+      ]
+    },
+    {
+      "id": "ikon_far",
+      "name": "Other Ikon mountains in reach for a weekend",
+      "pass": "Ikon",
+      "drive_hours": 6,
+      "note": "Mt Bachelor (OR), Schweitzer (ID), Red Mountain / Revelstoke / Cypress / Sun Peaks (BC) are Ikon as of this build - verify on ikonpass.com before planning. Not part of the weekly ranking.",
+      "links": [
+        "https://www.ikonpass.com/en/destinations"
+      ]
+    }
+  ]
+}

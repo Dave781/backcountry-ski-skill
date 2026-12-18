@@ -1,0 +1,26 @@
+# Secrets: API tokens and keys
+.env
+# Personal config (copy the .example files to start)
+config/profile.md
+config/sources.json
+config/strava_history.json
+config/muse-prompt.md
+config/zones.backup-*.json
+# The original owner's build log and notes (personal)
+BUILD-NOTES.md
+REFERENCE.md
+SOURCES.md
+CLAUDE.md
+# onX zone catalog and its refresher: built from onX pages for personal use, kept local
+config/onx_zones.json
+scripts/refresh_onx_zones.py
+# Raw snapshots and Strava exports
+data/
+# Reports and picks carry field-report themes from private groups
+reports/
+# Local Claude settings
+.claude/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
